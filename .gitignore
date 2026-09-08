@@ -1,0 +1,22 @@
+# Runtime state written by the app (per-machine, not source)
+.kraken_lcd.lock
+.kraken_lcd_history.json
+.kraken_lcd_lastdir.txt
+.kraken_lcd_layout.json
+.kraken_lcd_prefs.json
+.kraken_lcd_monitor.png
+.kraken_lcd_tmp.png
+
+# Build output
+Kraken LCD.exe
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
